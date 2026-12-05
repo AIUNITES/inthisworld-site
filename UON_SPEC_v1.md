@@ -1,5 +1,5 @@
 # UON — Universal Object Notation
-## Specification v1.0.0 (draft)
+## Specification v1.0.1 (draft)
 
 **Protocol family:** VWN (Virtual World Notation), peer to VMN, BEN and ENS
 **Maintained by:** AIUNITES LLC
@@ -202,6 +202,22 @@ the platform, not the data.
 
 ---
 
+## 8a. Grid-safe profile (for kits that travel)
+
+A kit marked **UON-GS** must build and run on any grid that speaks LSL, including older OpenSim and the Hypergrid. Rules:
+
+1. **Fixed data lives in notecards** inside the object (poses, presets, tables). A card gives them with `SCRIPT|<name>` - the emitter gives any item type (notecard, animation, object, texture), not only scripts.
+2. **A data script reads the notecard into script memory** and hands values to other scripts by link message.
+3. **Linkset data holds only small state** (current mode, a few flags) and every script checks it is there before using it. Littlefield (OpenSim 0.9.3.1) gives about 32 KB per object, Second Life 128 KB; older OpenSim may have none. A write that does not fit fails silently.
+4. **Plain LSL only**: no OSSL functions, no HTTP-in, no experience tools.
+5. **Find parts by name or tag, never by link number** - OpenSim can order links differently.
+6. **Prim count = links minus seated avatars** (count down from the last link while it is an avatar); do not rely on `llGetObjectPrimCount`.
+7. **Do not call face functions on avatar links** (`llGetLinkNumberOfSides` on an avatar stops the script on OpenSim).
+
+Reference: the Wedge Runner keeps its 173 poses in the "Wedge Runner Poses" notecard; VehicleData loads one mode at a time into linkset data when Morph asks for it.
+
+---
+
 ## 9. Permissions and licensing
 
 Export and rebuild only content you created or are licensed to rebuild. Third-party viewer
@@ -227,4 +243,5 @@ builder, not trusted from the file.
 
 | Version | Date | Notes |
 |---|---|---|
+| 1.0.1 draft | 2026-12-05 | Grid-safe profile (UON-GS): notecard data, small linkset data, plain LSL, emitter gives any item |
 | 1.0.0 draft | 2026-12-04 | First publication: model, three forms, kits, completeness and verification rules |
