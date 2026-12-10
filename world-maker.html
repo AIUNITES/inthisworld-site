@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VP15KRLV6P"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VP15KRLV6P');
+  </script>
+
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4573596965267859" crossorigin="anonymous"></script>
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary Meta Tags -->
+  <title>World Maker — Free Story &amp; World Generator | InThisWorld</title>
+  <meta name="title" content="World Maker — Free Story &amp; World Generator | InThisWorld">
+  <meta name="description" content="Free world maker and story generator. Type an idea and get a world: name, map, regions, factions, characters, a story hook and events. No sign-up, runs in your browser.">
+  <meta name="keywords" content="world maker, world generator, story generator, fantasy world generator, sci-fi world generator, worldbuilding, in this world maker, InThisWorld">
+  <meta name="author" content="AIUNITES">
+  <meta name="robots" content="index, follow">
+  
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://inthisworld.com/world-maker.html">
+  <meta property="og:title" content="InThisWorld World Maker - free story and world generator">
+  <meta property="og:description" content="Free world maker and story generator. Type an idea and get a world: name, map, regions, factions, characters, a story hook and events. No sign-up, runs in your browser.">
+  <meta property="og:image" content="https://aiunites.github.io/inthisworld-site/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="InThisWorld">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://inthisworld.com/world-maker.html">
+  <meta name="twitter:title" content="InThisWorld World Maker - free story and world generator">
+  <meta name="twitter:description" content="Free world maker and story generator. Type an idea and get a world: name, map, regions, factions, characters, a story hook and events. No sign-up, runs in your browser.">
+  <meta name="twitter:image" content="https://aiunites.github.io/inthisworld-site/images/og-image.png">
+
+  <meta name="theme-color" content="#8b5cf6">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "InThisWorld World Maker",
+    "url": "https://inthisworld.com/world-maker.html",
+    "description": "Free world maker and story generator: type an idea, get a world with a map, regions, factions, characters and events.",
+    "applicationCategory": "EntertainmentApplication",
+    "author": { "@type": "Organization", "name": "AIUNITES" }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
+  <!-- Auth system -->
+  <script src="js/config.js"></script>
+  <script src="js/password-utils.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+<link rel="canonical" href="https://inthisworld.com/world-maker.html"></head>
+<body>
+  <!-- AIUNITES Webring -->
+  <style>.aiunites-bar{position:fixed;top:0;left:0;right:0;z-index:1100;background:linear-gradient(90deg,#0a0a0f,#1a1a2e);border-bottom:1px solid rgba(99,102,241,.3);padding:8px 0;font-size:12px}.aiunites-bar-content{max-width:1400px;margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:12px;overflow-x:auto;scrollbar-width:none}.aiunites-bar-content::-webkit-scrollbar{display:none}.aiunites-bar a{color:rgba(255,255,255,.7);text-decoration:none;white-space:nowrap;transition:color .2s}.aiunites-bar a:hover{color:#fff}.aiunites-bar-brand{color:#6366f1!important;font-weight:600}.aiunites-bar-brand:hover{color:#818cf8!important}.aiunites-bar-active{color:#fff!important;text-decoration:underline;text-underline-offset:3px}.aiunites-bar-divider{color:rgba(255,255,255,.2)}.wb-arrow{display:none;position:fixed;top:0;width:36px;height:33px;align-items:center;justify-content:center;cursor:pointer;z-index:1102;border:none;padding:0;font-size:16px;line-height:1;color:rgba(255,255,255,.8);transition:color .2s,opacity .2s}.wb-arrow:hover{color:#fff}.wb-left{left:0;background:linear-gradient(90deg,#0d0d1a 55%,transparent)}.wb-right{right:0;background:linear-gradient(270deg,#0d0d1a 55%,transparent)}@media (hover:hover) and (pointer:fine){.wb-arrow{display:flex}}body{padding-top:38px!important}.nav,.site-nav,.main-nav,.landing-nav,.top-nav,nav[class*="nav"]{top:38px!important}</style>
+<button class="wb-arrow wb-left" id="wb-left" aria-label="Scroll webring left">&#8249;</button>
+<div class="aiunites-bar"><div class="aiunites-bar-content" id="wb-content">
+  <a href="https://aiunites.github.io/aiunites-site/" class="aiunites-bar-brand">&#9670; AIUNITES</a>
+  <span class="aiunites-bar-divider">|</span>
+</div></div>
+<button class="wb-arrow wb-right" id="wb-right" aria-label="Scroll webring right">&#8250;</button>
+<script>(function(){
+  var IS_LOCAL = location.protocol==='file:' || location.hostname==='localhost' || location.hostname==='127.0.0.1';
+  var BASE = IS_LOCAL ? '/' : 'https://aiunites.github.io/';
+  var JSON_URL = IS_LOCAL
+    ? '/aiunites-site/data/webring.json'
+    : 'https://aiunites.github.io/aiunites-site/data/webring.json';
+
+  var c = document.getElementById('wb-content');
+  var l = document.getElementById('wb-left');
+  var r = document.getElementById('wb-right');
+
+  function buildBar(sites) {
+    // Find current site
+    var path = location.pathname;
+    sites.forEach(function(s) {
+      var href = BASE + s.repo + '/';
+      var isCurrent = path.indexOf(s.repo) !== -1;
+      var a = document.createElement('a');
+      a.href = IS_LOCAL ? href + 'index.html' : href;
+      a.textContent = s.name;
+      if (isCurrent) a.className = 'aiunites-bar-active';
+      c.appendChild(a);
+    });
+    setupArrows();
+  }
+
+  function setupArrows() {
+    if (!c || !l || !r) return;
+    function upd() {
+      var atL = c.scrollLeft < 8;
+      var atR = c.scrollLeft >= c.scrollWidth - c.clientWidth - 8;
+      l.style.opacity = atL ? '0' : '1';
+      l.style.pointerEvents = atL ? 'none' : 'auto';
+      r.style.opacity = atR ? '0' : '1';
+      r.style.pointerEvents = atR ? 'none' : 'auto';
+    }
+    l.onclick = function(){ c.scrollBy({left:-220, behavior:'smooth'}); };
+    r.onclick = function(){ c.scrollBy({left:220, behavior:'smooth'}); };
+    c.addEventListener('scroll', upd, {passive:true});
+    upd();
+  }
+
+  fetch(JSON_URL)
+    .then(function(res){ return res.json(); })
+    .then(function(sites){ buildBar(sites); })
+    .catch(function(){
+      // Fallback: hardcoded list if JSON fetch fails
+      buildBar([
+        {name:'🌌 COSMOS', repo:'cosmostheopera-site'},
+        {name:'AIZines',   repo:'aizines-app'},
+        {name:'AIByJob',   repo:'aibyjob-demo'},
+        {name:'Redomy',    repo:'redomy-demo'},
+        {name:'VideoBate', repo:'videobate-site'},
+        {name:'🎤 VoiceStry', repo:'voicestry-site'},
+        {name:'FurnishThings', repo:'furnishthings-site'},
+        {name:'BizStry',   repo:'bizstry-site'},
+        {name:'AI YHWH',   repo:'aiyhwh-site'},
+        {name:'Cloudsion', repo:'cloudsion-site'},
+        {name:'Gameatica', repo:'gameatica-site'},
+        {name:'UptownIT',  repo:'uptownit-site'},
+        {name:'InThisWorld', repo:'inthisworld-site'},
+        {name:'ERPise',    repo:'erpise-site'},
+        {name:'ERPize',    repo:'erpize-site'},
+        {name:'AITSQL',    repo:'aitsql-site'}
+      ]);
+    });
+})();</script>
+
+<style>
+.wm{max-width:1180px;margin:0 auto;padding:110px 20px 60px;color:#e5e7eb;font-family:Inter,system-ui,sans-serif}
+.wm h1{font-size:clamp(2rem,4.5vw,3.2rem);margin:0 0 8px;line-height:1.1;background:linear-gradient(90deg,#a78bfa,#60a5fa,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wm .lead{color:#b8b5d6;font-size:1.08rem;max-width:760px;margin:0 0 22px}
+.wm-form{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.wm-form input{flex:1 1 420px;padding:14px 16px;border-radius:12px;border:1px solid rgba(139,92,246,.45);background:#14121f;color:#fff;font-size:1rem}
+.wm-btn{padding:13px 20px;border-radius:12px;border:1px solid rgba(139,92,246,.6);background:#1d1a2e;color:#fff;font-weight:700;cursor:pointer;font-size:.95rem;text-decoration:none;display:inline-block}
+.wm-btn.primary{background:linear-gradient(135deg,#8b5cf6,#6366f1);border-color:transparent}
+.wm-btn:hover{filter:brightness(1.15)}
+.wm-chips{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 26px}
+.wm-chips button{padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.05);color:#cfcde8;cursor:pointer;font-size:.85rem}
+.wm-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:22px}
+@media(max-width:860px){.wm-grid{grid-template-columns:1fr}}
+.wm-card{background:#14121f;border:1px solid rgba(139,92,246,.25);border-radius:16px;padding:20px}
+.wm-card h2{margin:0 0 4px;font-size:1.7rem;color:#fff}
+.wm-card h3{margin:18px 0 8px;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#a78bfa}
+.wm-tag{color:#93c5fd;font-style:italic;margin:0 0 10px}
+.wm-card p{margin:0 0 8px;line-height:1.55;color:#d6d4ec}
+.wm-list{list-style:none;padding:0;margin:0}
+.wm-list li{padding:8px 0;border-top:1px solid rgba(255,255,255,.06);line-height:1.45;color:#d6d4ec}
+.wm-list b{color:#fff}
+canvas.wm-map{width:100%;aspect-ratio:1/1;border-radius:12px;display:block;background:#0b0a12}
+.wm-events li{display:flex;gap:10px}
+.wm-events .n{color:#a78bfa;font-weight:800;min-width:26px}
+.wm-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.wm-note{color:#8f8cad;font-size:.85rem;margin-top:14px}
+.wm-cta{margin-top:34px;background:linear-gradient(135deg,rgba(139,92,246,.16),rgba(52,211,153,.08));border:1px solid rgba(139,92,246,.35);border-radius:18px;padding:24px}
+.wm-cta h2{margin:0 0 8px;color:#fff}
+.wm-faq h3{color:#fff;margin:20px 0 6px;font-size:1.05rem}
+.wm-faq p{color:#c7c5df;margin:0}
+</style>
+
+<main class="wm" id="world-maker">
+  <h1>World Maker</h1>
+  <p class="lead">Type an idea and the InThisWorld World Maker builds a world around it: a name, a map, regions, factions, characters, a story to start from and a chain of events to play through. Free, in your browser, no sign-up.</p>
+
+  <form class="wm-form" id="wmForm" autocomplete="off">
+    <input id="wmPrompt" maxlength="160" placeholder="e.g. a floating island city run by sky pirates" aria-label="Describe your world">
+    <button class="wm-btn primary" type="submit">Make my world</button>
+    <button class="wm-btn" type="button" id="wmRandom">Surprise me</button>
+  </form>
+  <div class="wm-chips" id="wmChips"></div>
+
+  <div class="wm-grid">
+    <section class="wm-card">
+      <h2 id="wmName">&nbsp;</h2>
+      <p class="wm-tag" id="wmTag"></p>
+      <p id="wmSetting"></p>
+      <h3>Regions</h3><ul class="wm-list" id="wmRegions"></ul>
+      <h3>Factions</h3><ul class="wm-list" id="wmFactions"></ul>
+      <h3>Characters</h3><ul class="wm-list" id="wmChars"></ul>
+    </section>
+    <section>
+      <div class="wm-card">
+        <canvas class="wm-map" id="wmMap" width="640" height="640" aria-label="Generated world map"></canvas>
+        <div class="wm-row">
+          <button class="wm-btn" type="button" id="wmReroll">New world, same idea</button>
+          <button class="wm-btn" type="button" id="wmCopy">Copy</button>
+          <button class="wm-btn" type="button" id="wmSave">Download .txt</button>
+          <button class="wm-btn" type="button" id="wmLink">Share link</button>
+        </div>
+      </div>
+      <div class="wm-card" style="margin-top:22px">
+        <h3 style="margin-top:0">The story begins</h3>
+        <p id="wmHook"></p>
+        <h3>Events</h3>
+        <ol class="wm-list wm-events" id="wmEvents"></ol>
+        <div class="wm-row"><button class="wm-btn" type="button" id="wmNext">Next event</button></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="wm-cta">
+    <h2>Want to walk around in it?</h2>
+    <p>InThisWorld Studios builds real 3D worlds for Second Life and OpenSim: terrain, houses and furnishings, vehicles and avatars, rebuilt prim by prim from data. Take your world idea there, or explore one of our 3D worlds in the browser right now.</p>
+    <div class="wm-row">
+      <a class="wm-btn primary" href="studio/participate.html">Build it with the Studio</a>
+      <a class="wm-btn" href="games/world-explorer.html">Explore a 3D world</a>
+      <a class="wm-btn" href="studio/index.html">See the Studios</a>
+    </div>
+  </div>
+
+  <section class="wm-faq">
+    <h3>What is the World Maker?</h3>
+    <p>A free world and story generator from InThisWorld. Your idea picks the world's theme (space, sea, fantasy, city, desert, ice, jungle, steampunk, haunted, sky and more), and the World Maker builds the details from it. The same idea always gives the same world, so you can share it with a link; "New world, same idea" rolls a fresh one.</p>
+    <h3>Can I use what it makes?</h3>
+    <p>Yes. Use your worlds for stories, tabletop games, role-play, school projects or as a brief for building in a virtual world.</p>
+    <h3>How is it made?</h3>
+    <p>Everything is generated in your browser from your words: nothing is uploaded and nothing is stored on our side.</p>
+  </section>
+</main>
+
+<script>
+(function(){
+// ---------- seeded random ----------
+function hash(s){var h=2166136261>>>0;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)>>>0;}return h>>>0;}
+function rng(seed){var a=seed>>>0;return function(){a=(a+0x6D2B79F5)>>>0;var t=a;t=Math.imul(t^(t>>>15),t|1);t^=t+Math.imul(t^(t>>>7),t|61);return((t^(t>>>14))>>>0)/4294967296;};}
+var R;function pick(a){return a[Math.floor(R()*a.length)];}function cap(s){return s.charAt(0).toUpperCase()+s.slice(1);}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(R()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+
+// ---------- themes ----------
+var T={
+ space:{k:/space|star|planet|galax|alien|orbit|moon|mars|nebula|asteroid|ship|cosmic/,sea:'#0b1030',land:['#3b2f5c','#5b4a8a','#8a78c9','#d8d0ff'],kind:'star system',
+  syl:['zor','vex','ast','ky','ra','nu','thel','ix','or','qua','lyr','dra'],
+  places:['orbital ring','derelict dreadnought','gas giant refinery','ice moon colony','asteroid mining belt','jump gate','solar sail harbor','crystal nebula'],
+  feats:['gravity that shifts at dusk','a sky full of dead satellites','storms of charged dust','ruins older than the stars around them','a sun that sings on radio bands'],
+  facts:['Free Traders Guild','Orbital Concord','Void Choir','Salvage Clans','the Last Fleet','Lumen Syndicate'],
+  roles:['smuggler captain','exiled navigator','android archivist','xeno-botanist','bounty hunter','station mayor'],
+  inc:['a distress call repeats from a ship lost 300 years ago','the jump gate opens on its own','an alien signal answers back','the colony air plant fails','a comet with a city inside appears']},
+ sea:{k:/sea|ocean|island|pirate|ship|coral|reef|water|tide|harbor|archipelago|mermaid|sail|boat/,sea:'#0a3a5c',land:['#c9b27c','#5f9a4f','#3f7a3f','#8a8a7a'],kind:'archipelago',
+  syl:['mar','isa','cor','tal','nau','pel','sor','va','ri','kel','sha','dun'],
+  places:['coral city','smugglers cove','lighthouse rock','sunken cathedral','storm reef','floating market','whale road','harbor of masts'],
+  feats:['tides that rise forty feet','islands that drift','glowing night water','a maelstrom that never closes','reefs that sing in storms'],
+  facts:['Brine Lords','Lantern Navy','Reef Kin','the Sunken Choir','Free Captains','Tidewardens'],
+  roles:['pirate queen','cartographer','lighthouse keeper','diver for hire','storm priest','harbor master'],
+  inc:['a ghost ship sails into the harbor','the tide goes out and does not come back','a map tattooed on a drowned sailor surfaces','the floating market sinks overnight','a sea serpent takes the trade fleet']},
+ fantasy:{k:/fantasy|dragon|magic|wizard|elf|elves|dwarf|castle|kingdom|knight|sword|witch|fae|orc|myth/,sea:'#173a52',land:['#7a9a4f','#4f7a3a','#8a7a5a','#e6e6ea'],kind:'realm',
+  syl:['el','dor','wyn','mir','gal','thra','ae','lor','van','ser','ith','bryn'],
+  places:['dragon spine mountains','elven high forest','dwarf hold','wizard tower','haunted barrow','royal citadel','fae crossing','burned library'],
+  feats:['magic that fades each winter','a moon that cracked in half','rivers that run uphill','dragons asleep under the hills','a forest that moves at night'],
+  facts:['Silver Crown','Circle of the Ninth Star','Ashen Order','Free Cities League','Wardens of the Wild','the Unbound'],
+  roles:['disgraced knight','hedge witch','dwarf engineer','elven exile','court spymaster','apprentice wizard'],
+  inc:['the old king dies without an heir','a dragon wakes and asks for a parley','magic stops working in the capital','a forbidden book is stolen','the fae door opens on midsummer']},
+ city:{k:/city|cyber|neon|street|tower|urban|metro|future|robot|hacker|corporat|megacity|downtown/,sea:'#0c1424',land:['#2a3346','#3c4862','#5b6a8c','#a6b4d6'],kind:'megacity',
+  syl:['neo','kai','vex','tok','ro','zen','mek','sol','tra','ny','lux','dex'],
+  places:['neon market','corporate spire','flooded undercity','sky rail hub','data vault','rooftop gardens','old harbor district','server cathedral'],
+  feats:['rain that never stops','ads that speak your name','a dome over the rich quarter','drones in every alley','a power grid that fails at midnight'],
+  facts:['Halcyon Corp','Street Saints','Ghost Net','City Wardens','Rail Union','the Glass Families'],
+  roles:['street hacker','detective android','rooftop courier','fixer','corporate whistleblower','noodle bar owner'],
+  inc:['every screen in the city goes dark','an AI asks for asylum','the sky rail stops between towers','a memory chip with a murder on it surfaces','the dome begins to crack']},
+ desert:{k:/desert|sand|dune|oasis|pyramid|egypt|sun|wasteland|caravan|canyon|mesa/,sea:'#7a5a2a',land:['#d8b87a','#c79a5a','#a8733f','#f0dcae'],kind:'dune sea',
+  syl:['sa','har','zah','qir','ka','tum','ra','ash','nef','ib','dun','sul'],
+  places:['glass dunes','oasis city','buried pyramid','salt flats','canyon monastery','caravan crossroads','sunken temple','windmill farms'],
+  feats:['sandstorms that uncover ruins','water worth more than gold','two suns','a mirage that is real','nights cold enough to freeze'],
+  facts:['Caravan Houses','Sun Priests','Sand Raiders','Water Guild','the Buried Kings','Free Nomads'],
+  roles:['caravan master','tomb robber','water diviner','desert prince','mapmaker','sand-ship pilot'],
+  inc:['the great oasis dries up','a storm uncovers a buried city','the water guild doubles its price','a caravan arrives with no one aboard','a second sun rises']},
+ ice:{k:/ice|snow|frozen|winter|arctic|polar|glacier|frost|tundra|viking|north/,sea:'#1f3550',land:['#cfe3f0','#a9c6db','#7f9fb8','#ffffff'],kind:'frozen north',
+  syl:['fro','skal','vin','is','hel','bjor','kaa','run','sval','eir','tor','nor'],
+  places:['glacier halls','frozen harbor','aurora peaks','hot spring village','mammoth plains','ice cathedral','buried longhouse','whale-bone market'],
+  feats:['a night that lasts four months','auroras that whisper','ice that remembers','wolves that hunt in hundreds','fire is sacred and rationed'],
+  facts:['Jarls of the Fjord','Keepers of the Flame','Ice Walkers','Whale Clans','Frost Witches','the Southern Traders'],
+  roles:['ice-fisher','skald','fire keeper','exiled jarl','sled courier','frost witch'],
+  inc:['the hot springs go cold','something frozen in the glacier opens its eyes','the long night comes early','a southern ship arrives with fever','the aurora turns red']},
+ jungle:{k:/jungle|forest|rain|tropic|vine|temple|tribe|dinosaur|swamp|wild|lost/,sea:'#0f3a3a',land:['#2f7a3a','#1f5a2a','#5a8a3a','#9ac06a'],kind:'wildland',
+  syl:['xal','ama','tep','quo','ka','zu','mal','oc','ti','naw','yan','ru'],
+  places:['vine cities','stepped temple','river delta','sky canopy','lost valley','spirit lake','mangrove maze','waterfall shrine'],
+  feats:['rain every afternoon','beasts larger than houses','a canopy you can walk on','plants that move','a river that changes course weekly'],
+  facts:['Canopy Clans','Temple Keepers','River Traders','the Green Silence','Explorers Society','Beast Riders'],
+  roles:['jungle guide','temple oracle','beast rider','lost explorer','herbalist','river pirate'],
+  inc:['the temple doors open for the first time in an age','the rains stop','a lost explorer walks out of the jungle, unaged','a giant beast blocks the river','the canopy catches fire']},
+ steampunk:{k:/steam|clock|gear|brass|airship|victorian|machine|invent|industrial|cog/,sea:'#2a2a3a',land:['#8a6a3a','#6a5a4a','#a8844f','#d8c08a'],kind:'industrial empire',
+  syl:['brass','cog','vic','hav','ster','mill','ash','bel','wick','ford','tun','gale'],
+  places:['clocktower capital','airship docks','coal valleys','inventors quarter','sky foundry','rail baron estates','smog harbor','automaton works'],
+  feats:['smog that blots out the sun','airships on every horizon','a great clock that runs the city','automatons doing every job','a rail line around the world'],
+  facts:['Brass Parliament','Inventors Guild','Rail Barons','Smog Runners','Clockwork Church','the Luddite Ring'],
+  roles:['airship captain','inventor','clockmaker','union organizer','sky pirate','automaton with a secret'],
+  inc:['the great clock stops','an automaton refuses an order','a new engine makes coal worthless','the airship docks burn','a rail baron vanishes']},
+ haunted:{k:/haunt|ghost|horror|dark|vampire|zombie|curse|spooky|halloween|gothic|shadow|undead/,sea:'#160f1f',land:['#3a2f3f','#4f3f4a','#6a5a5f','#9a8a8f'],kind:'shadowland',
+  syl:['mor','grim','vel','dra','nox','sab','cra','ul','ves','kor','bly','thorn'],
+  places:['manor on the hill','drowned village','bone orchard','cathedral of bells','fog moors','crypt city','last lighthouse','the silent mill'],
+  feats:['fog that never lifts','bells that ring by themselves','the dead who come back on Sundays','a moon that is always full','mirrors that show other rooms'],
+  facts:['Order of the Lantern','Old Families','Gravekeepers','the Hollow Choir','Witch Hunters','the Pale Court'],
+  roles:['ghost hunter','gravekeeper','cursed heir','village doctor','medium','lantern bearer'],
+  inc:['every bell rings at midnight','a grave is found empty','the fog swallows a whole street','a child speaks with a dead woman\'s voice','the manor lights come on after fifty years']},
+ sky:{k:/sky|cloud|float|flying|air|wind|heaven|bird|balloon/,sea:'#7fb2e6',land:['#ffffff','#e6eef8','#c9d6e8','#9fb8d8'],kind:'sky realm',
+  syl:['aer','zeph','cel','alt','ny','ora','vel','sky','lum','wis','ari','ven'],
+  places:['floating isle capital','cloud harbor','wind temple','storm wall','sky farms','balloon market','fallen island','sun spire'],
+  feats:['islands held up by singing stones','no ground below the clouds','winds that carry voices','storms that last a season','birds big enough to ride'],
+  facts:['Wind Guild','Island Houses','Storm Riders','Cloud Monks','the Fallen','Sky Navy'],
+  roles:['sky pirate','wind reader','island heir','bird rider','cloud monk','balloon smith'],
+  inc:['an island starts to fall','the winds stop for a day','a storm wall opens to show land below','a singing stone is stolen','the sky navy blockades the harbor']}
+};
+var ORDER=['space','sea','fantasy','city','desert','ice','jungle','steampunk','haunted','sky'];
+var IDEAS=['a floating island city run by sky pirates','a dying star system with one last colony','a frozen kingdom where fire is sacred','a neon city where it never stops raining','an archipelago of drifting islands','a jungle temple that wakes every hundred years','a haunted fishing village on the fog moors','a steampunk empire of airships and clocks','a desert with two suns and buried kings','a magic realm where dragons sleep under the hills'];
+
+function themeOf(p){var sc=[];for(var i=0;i<ORDER.length;i++){var re=new RegExp(T[ORDER[i]].k.source,'g'),m,n=0,first=1e9;
+  while((m=re.exec(p))){n++;if(m.index<first)first=m.index;}if(n)sc.push({t:ORDER[i],n:n,f:first});}
+ sc.sort(function(a,b){return b.n-a.n||a.f-b.f;});var hits=sc.map(function(x){return x.t;});
+ if(!hits.length)hits=[ORDER[hash(p)%ORDER.length]];return hits;}
+function an(w){return /^[aeiou]/i.test(w)?'An':'A';}
+function the(f){return /^the /i.test(f)?f:'the '+f;}
+function The(f){var x=the(f);return x.charAt(0).toUpperCase()+x.slice(1);}
+function name(t,n){var s='';for(var i=0;i<n;i++)s+=pick(t.syl);return cap(s);}
+
+var W=null,evShown=0;
+function make(prompt,salt){
+ prompt=(prompt||'').trim()||pick(IDEAS);
+ R=rng(hash(prompt.toLowerCase()+'|'+(salt||0)));
+ var hits=themeOf(prompt.toLowerCase()),t=T[hits[0]],t2=T[hits[1]||hits[0]];
+ var w={prompt:prompt,salt:salt||0,theme:hits[0],kind:t.kind};
+ w.name=name(t,2+(R()<.4?1:0));
+ w.tag=an(t.kind)+' '+t.kind+' of '+pick(t.feats)+(t2!==t?' and '+pick(t2.feats):'')+'.';
+ var age=pick(['three hundred','a thousand','nine','forty','seven thousand','two hundred']);
+ w.setting=w.name+' grew from your idea: "'+prompt+'". For '+age+' years it has been known for '+pick(t.feats)+', and lately for '+pick(t.feats.concat(t2.feats))+'. '+pick(['Travelers come for the trade and stay for the danger.','Most people never leave the place they were born.','Old maps of it disagree with each other.','Nobody agrees on who rules it.','It is beautiful, and it is running out of time.']);
+ var pl=shuffle(t.places.concat(t2!==t?t2.places.slice(0,3):[])).slice(0,5);
+ w.regions=pl.map(function(p){return{n:name(t,2),what:p,note:pick(['ruled by '+the(pick(t.facts)),'where the story starts','nobody returns from it','richest place in the '+t.kind,'contested ground','sacred and forbidden','a crossroads for trade','half in ruins'])};});
+ var fa=shuffle(t.facts).slice(0,3);
+ w.factions=fa.map(function(f,i){return{n:The(f),want:pick(['control of '+w.regions[i%5].n,'to bring back the old ways','to open what was sealed','to leave '+w.name+' forever','to rule the whole '+t.kind,'to keep a terrible secret','profit, whatever it costs']),rel:i==0?'holds power now':i==1?'wants it':'plays both sides'};});
+ var ro=shuffle(t.roles).slice(0,3);
+ var goals=shuffle(['hiding who they really are','owes a debt to '+the(fa[0]),'knows the way to '+w.regions[3].n,'wants revenge on '+the(fa[1]),'is the only one who saw what happened','is secretly working for '+the(fa[2]),'is searching for a lost sibling','was born in '+w.regions[4].n+' and swore never to return']);
+ w.chars=ro.map(function(r,i){return{n:name(t,2)+' '+name(t,1+(R()<.5?1:0)),role:r,goal:goals[i]};});
+ var inc=shuffle(t.inc.concat(t2!==t?t2.inc:[]));
+ w.hook='It begins in '+w.regions[0].n+', the '+w.regions[0].what+'. '+cap(inc[0])+'. '+w.chars[0].n+', '+an(w.chars[0].role).toLowerCase()+' '+w.chars[0].role+', is the first to notice - and '+the(fa[0])+' want it kept quiet.';
+ w.events=[cap(inc[1])+'.',The(fa[1])+' make their move on '+w.regions[1].n+'.',w.chars[1].n+' ('+w.chars[1].role+') turns up with a warning about '+w.regions[2].n+'.',cap(inc[2]||inc[0])+'.','An old map shows a way into '+w.regions[3].n+' that should not exist.',The(fa[2])+' offer a deal, and '+w.chars[2].n+' is the price.',cap(inc[3]||inc[1])+'.','What was found in '+w.regions[4].n+' changes everything: '+pick(['it was never a '+w.regions[4].what,'someone built it on purpose','it is still awake','it belongs to '+the(fa[0])])+'.'];
+ w.map=hash(prompt+'|map|'+(salt||0));
+ return w;
+}
+
+// ---------- map ----------
+function drawMap(w){
+ var c=document.getElementById('wmMap'),g=c.getContext('2d'),N=128,S=c.width/N,t=T[w.theme];
+ var r=rng(w.map),grid=[],g0=[];
+ for(var i=0;i<(N/8+1)*(N/8+1);i++)g0.push(r());
+ function v(x,y){var s=8,X=Math.floor(x/s),Y=Math.floor(y/s),fx=x/s-X,fy=y/s-Y,M=N/8+1;function at(a,b){return g0[(b%M)*M+(a%M)];}
+  var a=at(X,Y),b=at(X+1,Y),cc=at(X,Y+1),d=at(X+1,Y+1);fx=fx*fx*(3-2*fx);fy=fy*fy*(3-2*fy);return a+(b-a)*fx+(cc-a)*fy+(a-b-cc+d)*fx*fy;}
+ var r2=rng(w.map^0x9e3779b9),g1=[];for(i=0;i<(N/4+1)*(N/4+1);i++)g1.push(r2());
+ function v2(x,y){var s=4,X=Math.floor(x/s),Y=Math.floor(y/s),fx=x/s-X,fy=y/s-Y,M=N/4+1;function at(a,b){return g1[(b%M)*M+(a%M)];}
+  var a=at(X,Y),b=at(X+1,Y),cc=at(X,Y+1),d=at(X+1,Y+1);return a+(b-a)*fx+(cc-a)*fy+(a-b-cc+d)*fx*fy;}
+ for(var y=0;y<N;y++)for(var x=0;x<N;x++){var dx=(x-N/2)/(N/2),dy=(y-N/2)/(N/2),fall=Math.sqrt(dx*dx+dy*dy);
+  var h=v(x,y)*.7+v2(x,y)*.3-fall*.55+.12;grid.push(h);
+  var col;if(h<.25)col=t.sea;else if(h<.3)col=t.land[0];else if(h<.45)col=t.land[1];else if(h<.6)col=t.land[2];else col=t.land[3];
+  g.fillStyle=col;g.fillRect(x*S,y*S,S+.5,S+.5);}
+ // coast glow
+ g.globalAlpha=.18;g.fillStyle='#ffffff';for(y=1;y<N-1;y++)for(x=1;x<N-1;x++){var hh=grid[y*N+x];if(hh>=.25&&(grid[y*N+x-1]<.25||grid[y*N+x+1]<.25||grid[(y-1)*N+x]<.25||grid[(y+1)*N+x]<.25))g.fillRect(x*S,y*S,S,S);}g.globalAlpha=1;
+ // region markers on land
+ var land=[];for(i=0;i<grid.length;i++)if(grid[i]>.33)land.push(i);
+ var used=[];g.font='bold 15px Inter,system-ui,sans-serif';g.textAlign='center';
+ w.regions.forEach(function(reg,k){var best=null,tries=0;while(tries++<60&&land.length){var idx=land[Math.floor(r()*land.length)],px=idx%N,py=Math.floor(idx/N);
+   if(px<10||px>N-10||py<8||py>N-8)continue;var ok=used.every(function(u){return Math.hypot(u[0]-px,u[1]-py)>22;});if(ok){best=[px,py];break;}}
+  if(!best)return;used.push(best);var X=best[0]*S,Y=best[1]*S;
+  g.fillStyle=k==0?'#fbbf24':'#ffffff';g.strokeStyle='#000';g.lineWidth=3;g.beginPath();g.arc(X,Y,k==0?8:6,0,7);g.fill();g.stroke();
+  g.lineWidth=4;g.strokeStyle='rgba(0,0,0,.75)';g.strokeText(reg.n,X,Y-14);g.fillStyle='#fff';g.fillText(reg.n,X,Y-14);});
+ g.font='bold 20px Inter,system-ui,sans-serif';g.textAlign='left';g.lineWidth=5;g.strokeStyle='rgba(0,0,0,.7)';g.strokeText(w.name,16,32);g.fillStyle='#fff';g.fillText(w.name,16,32);
+}
+
+// ---------- render ----------
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function li(html){return '<li>'+html+'</li>';}
+function show(w){W=w;evShown=3;
+ document.getElementById('wmName').textContent=w.name;
+ document.getElementById('wmTag').textContent=w.tag;
+ document.getElementById('wmSetting').textContent=w.setting;
+ document.getElementById('wmRegions').innerHTML=w.regions.map(function(r){return li('<b>'+esc(r.n)+'</b> - '+esc(r.what)+', '+esc(r.note));}).join('');
+ document.getElementById('wmFactions').innerHTML=w.factions.map(function(f){return li('<b>'+esc(f.n)+'</b> ('+esc(f.rel)+') want '+esc(f.want));}).join('');
+ document.getElementById('wmChars').innerHTML=w.chars.map(function(c){return li('<b>'+esc(c.n)+'</b>, '+esc(c.role)+' - '+esc(c.goal));}).join('');
+ document.getElementById('wmHook').textContent=w.hook;
+ events();drawMap(w);
+ try{history.replaceState(null,'',location.pathname+'?w='+encodeURIComponent(w.prompt)+(w.salt?'&v='+w.salt:''));}catch(e){}
+ if(window.gtag)try{gtag('event','world_maker_generate',{theme:w.theme});}catch(e){}
+}
+function events(){document.getElementById('wmEvents').innerHTML=W.events.slice(0,evShown).map(function(e,i){return '<li><span class="n">'+(i+1)+'</span><span>'+esc(e)+'</span></li>';}).join('');
+ document.getElementById('wmNext').style.display=evShown>=W.events.length?'none':'';}
+function asText(w){return w.name+'\n'+w.tag+'\n\n'+w.setting+'\n\nREGIONS\n'+w.regions.map(function(r){return '- '+r.n+': '+r.what+', '+r.note;}).join('\n')+
+ '\n\nFACTIONS\n'+w.factions.map(function(f){return '- '+f.n+' ('+f.rel+') want '+f.want;}).join('\n')+'\n\nCHARACTERS\n'+w.chars.map(function(c){return '- '+c.n+', '+c.role+' - '+c.goal;}).join('\n')+
+ '\n\nTHE STORY BEGINS\n'+w.hook+'\n\nEVENTS\n'+w.events.map(function(e,i){return (i+1)+'. '+e;}).join('\n')+'\n\nMade with the InThisWorld World Maker - https://inthisworld.com/world-maker.html?w='+encodeURIComponent(w.prompt)+(w.salt?'&v='+w.salt:'')+'\n';}
+
+var input=document.getElementById('wmPrompt');
+document.getElementById('wmForm').addEventListener('submit',function(e){e.preventDefault();show(make(input.value,0));});
+document.getElementById('wmRandom').addEventListener('click',function(){R=rng(Date.now()>>>0);input.value=pick(IDEAS);show(make(input.value,0));});
+document.getElementById('wmReroll').addEventListener('click',function(){show(make(W.prompt,(W.salt||0)+1));});
+document.getElementById('wmNext').addEventListener('click',function(){evShown=Math.min(W.events.length,evShown+1);events();});
+document.getElementById('wmCopy').addEventListener('click',function(){var b=this;try{navigator.clipboard.writeText(asText(W)).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1500);});}catch(e){}});
+document.getElementById('wmSave').addEventListener('click',function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([asText(W)],{type:'text/plain'}));a.download=W.name.toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-world.txt';a.click();});
+document.getElementById('wmLink').addEventListener('click',function(){var b=this;try{navigator.clipboard.writeText(location.href).then(function(){b.textContent='Link copied';setTimeout(function(){b.textContent='Share link';},1500);});}catch(e){}});
+var chips=document.getElementById('wmChips');IDEAS.slice(0,6).forEach(function(i){var b=document.createElement('button');b.type='button';b.textContent=i;b.onclick=function(){input.value=i;show(make(i,0));};chips.appendChild(b);});
+var q=new URLSearchParams(location.search),p0=q.get('w');
+if(p0){input.value=p0;show(make(p0,parseInt(q.get('v')||'0',10)||0));}else{input.value=IDEAS[0];show(make(IDEAS[0],0));}
+})();
+</script>
+
+  <footer class="footer"><div class="container"><p>🌍 InThisWorld - Virtual World Sandbox</p><p>&copy; 2026 InThisWorld. A product of <a href="https://aiunites.github.io/aiunites-site">AIUNITES</a></p><div style="margin-top:8px;"><a href="https://aiunites.github.io/aiunites-site/legal.html#privacy" style="color:rgba(255,255,255,0.5);margin:0 6px;">Privacy Policy</a> · <a href="https://aiunites.github.io/aiunites-site/legal.html#terms" style="color:rgba(255,255,255,0.5);margin:0 6px;">Terms of Service</a> · <a href="https://github.com/AIUNITES/inthisworld-site/issues" target="_blank" style="color:rgba(255,255,255,0.5);margin:0 6px;">Developer Feedback</a></div></div></footer>
+  <!-- Floating Help Button -->
+  <style>.help-fab{position:fixed;bottom:24px;right:24px;width:auto;padding:0 16px;height:48px;background:linear-gradient(135deg,#ff3366,#ff6b35);border-radius:24px;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#fff;text-decoration:none;box-shadow:0 4px 20px rgba(255,51,102,0.4);transition:all 0.3s;z-index:9999;}.help-fab:hover{transform:scale(1.05);box-shadow:0 6px 30px rgba(255,51,102,0.5);}</style>
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLSeQUi49AdTBRjetz5MDFQgMIkm9-vOMb_ARKwYEz41j_Nfiwg/viewform?usp=pp_url&entry.2053726945=InThisWorld" target="_blank" class="help-fab">💬 Help / Feedback</a>
+</body>
+</html>
