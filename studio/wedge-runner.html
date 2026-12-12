@@ -33,15 +33,16 @@ body{padding-top:36px}.nav{position:sticky;top:36px;z-index:1000;padding:1rem 2r
 <div class="photos"><figure><img src="img/vehicles-1.jpg" alt="The Wedge Runner in car mode, a dark teal wedge-shaped sports car with silver five-spoke wheels" loading="lazy"><figcaption>Car mode: a two-seat wedge sports car.</figcaption></figure>
 <figure><img src="img/vehicles-2.jpg" alt="The Wedge Runner in hydrofoil mode, riding above the water on red and white foils" loading="lazy"><figcaption>Foil mode: up on its hydrofoils above the water.</figcaption></figure></div>
 <section class="howto"><h2>The modes</h2><table>
-<tr><th>Mode</th><th>What changes</th></tr>
-<tr><td><b>Car</b></td><td>A two-seater with see-through wheel arches, wrap-around corner lights and a rear spoiler for downforce. With the top down, a tonneau cover closes the space behind the seats.</td></tr>
-<tr><td><b>Boat</b></td><td>The wheels retract, the sides close up solid and the top opens. A wake and jet spray follow it, and it can pull a water skier on a tow rope.</td></tr>
-<tr><td><b>Foil</b></td><td>Splayed struts drop from the hull to angled foils, and the car lifts up onto them as it gains speed and banks into turns, inspired by the 1970s Sportfoil.</td></tr>
-<tr><td><b>Sub</b></td><td>Same sealed body as the boat. The turbines swing out as propellers and it blows bubbles under water.</td></tr>
-<tr><td><b>Hover</b></td><td>For the sky, not just skimming the ground. The wheels turn flat into spinning turbines in dark casings, out past the sides of the body.</td></tr>
-<tr><td><b>Plane</b></td><td>A lifting body with swept wings, and small fin wings where the wheels were. It taxis flat on the ground before take-off.</td></tr>
-<tr><td><b>Space Jet</b></td><td>Solar-sail panels and X-33 style wings, with no gravity, like the classic multi-vehicle space modes.</td></tr>
-</table></section>
+<tr><th>Mode</th><th>What changes</th><th>In AIUNITES Notation</th></tr>
+<tr><td><b>Car</b></td><td>A two-seater with see-through wheel arches, wrap-around corner lights and a rear spoiler for downforce. With the top down, a tonneau cover closes the space behind the seats.</td><td><code>@VMN(Car) @MODE(Drive)</code></td></tr>
+<tr><td><b>Boat</b></td><td>The wheels retract, the sides close up solid and the top opens. A wake and jet spray follow it, and it can pull a water skier on a tow rope.</td><td><code>@VMN(Sea) @MODE(Cruise)</code></td></tr>
+<tr><td><b>Foil</b></td><td>Splayed struts drop from the hull to angled foils, and the car lifts up onto them as it gains speed and banks into turns, inspired by the 1970s Sportfoil.</td><td><code>@VMN(Sea) @MODE(Foil)</code></td></tr>
+<tr><td><b>Sub</b></td><td>Same sealed body as the boat. The turbines swing out as propellers and it blows bubbles under water.</td><td><code>@VMN(Sub) @MODE(Dive)</code></td></tr>
+<tr><td><b>Hover</b></td><td>For the sky, not just skimming the ground. The wheels turn flat into spinning turbines in dark casings, out past the sides of the body.</td><td><code>@VMN(Air) @MODE(Hover)</code></td></tr>
+<tr><td><b>Plane</b></td><td>A lifting body with swept wings, and small fin wings where the wheels were. It taxis flat on the ground before take-off.</td><td><code>@VMN(Air) @MODE(Cruise)</code></td></tr>
+<tr><td><b>Space Jet</b></td><td>Solar-sail panels and X-33 style wings, with no gravity, like the classic multi-vehicle space modes.</td><td><code>@VMN(Space) @MODE(Cruise)</code></td></tr>
+</table>
+<p>The whole car is <code>@VMN(Multi:Car+Sea+Sub+Air+Space)</code>, and a change of shape is a transition, for example <code>@MODE(Transition:CarToSea)</code> when it drives into the water. That is <a href="https://aiunites.com/notation.html">AIUNITES Notation</a>: the same plain-text language the Avatar studio uses for bodies and poses.</p></section>
 <section class="howto"><h2>Driving it</h2><ul>
 <li><b>Cruise by default</b> in every mode, so there's no holding a key down. It can be turned off.</li>
 <li><b>Turbo</b> for extra speed in any mode.</li>
