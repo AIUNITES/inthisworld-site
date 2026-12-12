@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -155,7 +155,7 @@ footer a{color:var(--purple2);text-decoration:none;}
     <div><strong style="color:var(--text)">Creators and builders:</strong> world designers scripting NPC behavior, animators authoring poses, developers building movement-aware apps.</div>
   </div>
   <div class="hero-tags">
-    <span class="htag" style="color:var(--mnn);border-color:var(--mnn);background:rgba(52,211,153,.08)">MNN · Body</span>
+    <span class="htag" style="color:var(--mnn);border-color:var(--mnn);background:rgba(52,211,153,.08)">HMN-MNN · Body</span>
     <span class="htag" style="color:var(--fnn);border-color:var(--fnn);background:rgba(244,114,182,.08)">FNN · Face</span>
     <span class="htag" style="color:var(--vmn);border-color:var(--vmn);background:rgba(34,211,238,.08)">VMN · Vehicle</span>
     <span class="htag" style="color:var(--vrn);border-color:var(--vrn);background:rgba(251,146,60,.08)">VRN · Voice</span>
@@ -180,9 +180,9 @@ footer a{color:var(--purple2);text-decoration:none;}
   SECTION 1: AVATAR BODY STATES
 ══════════════════════════════════════════ -->
 <div class="section-hdr">
-  <div class="tag" style="color:var(--mnn);border-color:var(--mnn);background:rgba(52,211,153,.07)">● MNN · Body</div>
+  <div class="tag" style="color:var(--mnn);border-color:var(--mnn);background:rgba(52,211,153,.07)">● HMN-MNN · Body</div>
   <h2>Body Movement States</h2>
-  <p>MNN strings for common movement patterns. A physical therapist documenting a patient's gait uses the same notation as an avatar controller. The virtual world makes it visible — the string is identical in a clinic log, a game engine, or a cable rig.</p>
+  <p>HMN-MNN strings for common movement patterns. A physical therapist documenting a patient's gait uses the same notation as an avatar controller. The virtual world makes it visible — the string is identical in a clinic log, a game engine, or a cable rig.</p>
 </div>
 
 <div class="grid">
@@ -193,7 +193,7 @@ footer a{color:var(--purple2);text-decoration:none;}
       <div class="card-desc">Avatar standing at rest. Core lightly engaged for postural stability.</div>
     </div>
     <div class="card-body">
-      <div class="codeblock"><span class="cbadge" style="background:rgba(52,211,153,.15);color:var(--mnn)">MNN</span>
+      <div class="codeblock"><span class="cbadge" style="background:rgba(52,211,153,.15);color:var(--mnn)">HMN-MNN</span>
         <pre><span class="t-mov">@MOV(Idle)</span> <span class="t-act">@ACT(TrA:1, Ers:1)</span> <span class="t-nerve">>> Intercost/DorsRami</span></pre>
       </div>
       <button class="copy-btn" onclick="copy('@MOV(Idle) @ACT(TrA:1, Ers:1) >> Intercost/DorsRami', this)">⎘ Copy String</button>
@@ -206,7 +206,7 @@ footer a{color:var(--purple2);text-decoration:none;}
       <div class="card-desc">Natural forward gait. Glutes and quads alternate, gastrocnemius push-off.</div>
     </div>
     <div class="card-body">
-      <div class="codeblock"><span class="cbadge" style="background:rgba(52,211,153,.15);color:var(--mnn)">MNN</span>
+      <div class="codeblock"><span class="cbadge" style="background:rgba(52,211,153,.15);color:var(--mnn)">HMN-MNN</span>
         <pre><span class="t-mov">@MOV(Walk)</span> <span class="t-act">@ACT(Glu.Mx:2, Quad.RF:2, Gas:1)</span> <span class="t-nerve">>> InfGlu/Fem/Tib</span></pre>
       </div>
       <button class="copy-btn" onclick="copy('@MOV(Walk) @ACT(Glu.Mx:2, Quad.RF:2, Gas:1) >> InfGlu/Fem/Tib', this)">⎘ Copy String</button>
@@ -219,7 +219,7 @@ footer a{color:var(--purple2);text-decoration:none;}
       <div class="card-desc">High-effort locomotion. Glutes max + quads at peak, hip flexors engaged.</div>
     </div>
     <div class="card-body">
-      <div class="codeblock"><span class="cbadge" style="background:rgba(52,211,153,.15);color:var(--mnn)">MNN</span>
+      <div class="codeblock"><span class="cbadge" style="background:rgba(52,211,153,.15);color:var(--mnn)">HMN-MNN</span>
         <pre><span class="t-mov">@MOV(Run)</span> <span class="t-act">@ACT(Glu.Mx:3, Quad.RF:3, HpFl:2, Gas:2)</span> <span class="t-nerve">>> InfGlu/Fem/Tib</span></pre>
       </div>
       <button class="copy-btn" onclick="copy('@MOV(Run) @ACT(Glu.Mx:3, Quad.RF:3, HpFl:2, Gas:2) >> InfGlu/Fem/Tib', this)">⎘ Copy String</button>
@@ -232,7 +232,7 @@ footer a{color:var(--purple2);text-decoration:none;}
       <div class="card-desc">Avatar fly mode. Shoulder girdle stabilized, core braced for horizontal posture.</div>
     </div>
     <div class="card-body">
-      <div class="codeblock"><span class="cbadge" style="background:rgba(52,211,153,.15);color:var(--mnn)">MNN</span>
+      <div class="codeblock"><span class="cbadge" style="background:rgba(52,211,153,.15);color:var(--mnn)">HMN-MNN</span>
         <pre><span class="t-mov">@MOV(Fly)</span> <span class="t-act">@ACT(Trp.L:2, Ser:2, TrA:2)</span> <span class="t-nerve">>> CNXI/LTh/Intercost</span>
 <span class="t-jnt">@JNT(Bi.Sh:Flex=30,Abd=20)</span></pre>
       </div>
@@ -246,7 +246,7 @@ footer a{color:var(--purple2);text-decoration:none;}
       <div class="card-desc">Standard seated posture. Hip flexors + lumbar extensors holding position.</div>
     </div>
     <div class="card-body">
-      <div class="codeblock"><span class="cbadge" style="background:rgba(52,211,153,.15);color:var(--mnn)">MNN</span>
+      <div class="codeblock"><span class="cbadge" style="background:rgba(52,211,153,.15);color:var(--mnn)">HMN-MNN</span>
         <pre><span class="t-mov">@MOV(Sit)</span> <span class="t-act">@ACT(HpFl:2, Ers:1, TrA:1)</span> <span class="t-nerve">>> Fem/DorsRami</span>
 <span class="t-jnt">@JNT(Bi.Hip:Flex=90 Bi.Kn:Flex=90)</span></pre>
       </div>
@@ -260,7 +260,7 @@ footer a{color:var(--purple2);text-decoration:none;}
       <div class="card-desc">Ground-level sit. Hip external rotation, adductors relaxed, core upright.</div>
     </div>
     <div class="card-body">
-      <div class="codeblock"><span class="cbadge" style="background:rgba(52,211,153,.15);color:var(--mnn)">MNN</span>
+      <div class="codeblock"><span class="cbadge" style="background:rgba(52,211,153,.15);color:var(--mnn)">HMN-MNN</span>
         <pre><span class="t-mov">@MOV(Sit.Floor)</span> <span class="t-act">@ACT(Pir:2, Ers:1, TrA:1)</span> <span class="t-nerve">>> Sci.T/DorsRami</span>
 <span class="t-jnt">@JNT(Bi.Hip:Flex=90,ER=45)</span></pre>
       </div>
@@ -274,7 +274,7 @@ footer a{color:var(--purple2);text-decoration:none;}
       <div class="card-desc">Avatar swim mode. Lat dominant, shoulder rotation, core anti-extension.</div>
     </div>
     <div class="card-body">
-      <div class="codeblock"><span class="cbadge" style="background:rgba(52,211,153,.15);color:var(--mnn)">MNN</span>
+      <div class="codeblock"><span class="cbadge" style="background:rgba(52,211,153,.15);color:var(--mnn)">HMN-MNN</span>
         <pre><span class="t-mov">@MOV(Swim)</span> <span class="t-act">@ACT(Lat:2, Pec.S:2, TrA:2, Obl.E:1)</span> <span class="t-nerve">>> ThDors/MedPec</span></pre>
       </div>
       <button class="copy-btn" onclick="copy('@MOV(Swim) @ACT(Lat:2, Pec.S:2, TrA:2, Obl.E:1) >> ThDors/MedPec', this)">⎘ Copy String</button>
@@ -287,7 +287,7 @@ footer a{color:var(--purple2);text-decoration:none;}
       <div class="card-desc">Rhythmic full-body movement. Core rotation dominant, arms free.</div>
     </div>
     <div class="card-body">
-      <div class="codeblock"><span class="cbadge" style="background:rgba(52,211,153,.15);color:var(--mnn)">MNN</span>
+      <div class="codeblock"><span class="cbadge" style="background:rgba(52,211,153,.15);color:var(--mnn)">HMN-MNN</span>
         <pre><span class="t-mov">@MOV(Dance)</span> <span class="t-act">@ACT(Obl.E:2, TrA:1, Glu.Md:1)</span> <span class="t-nerve">>> Intercost/SupGlu</span></pre>
       </div>
       <button class="copy-btn" onclick="copy('@MOV(Dance) @ACT(Obl.E:2, TrA:1, Glu.Md:1) >> Intercost/SupGlu', this)">⎘ Copy String</button>
@@ -301,7 +301,7 @@ footer a{color:var(--purple2);text-decoration:none;}
   SECTION 2: SOCIAL INTERACTIONS (MNN + FNN + VRN)
 ══════════════════════════════════════════ -->
 <div class="section-hdr" style="margin-top:52px">
-  <div class="tag" style="color:var(--fnn);border-color:var(--fnn);background:rgba(244,114,182,.07)">● MNN + FNN + VRN · Social</div>
+  <div class="tag" style="color:var(--fnn);border-color:var(--fnn);background:rgba(244,114,182,.07)">● HMN-MNN + FNN + VRN · Social</div>
   <h2>Social Interactions &amp; Expressions</h2>
   <p>Compound strings encoding body, face, and voice together — a complete behavioral state at one moment. Useful anywhere an expression must be precisely reproduced: actor coaching, NPC scripting, clinical expression assessment, or vocal training feedback.</p>
 </div>
@@ -319,7 +319,7 @@ footer a{color:var(--purple2);text-decoration:none;}
 <span class="t-jnt">@JNT(R.Sh:Flex=100,Abd=60)</span>
 <span class="t-fnn">@FNN(Zyg.Mj:3, Orb.Oc.O:2)</span> <span class="t-nerve">>> CNVII/Zyg</span></pre>
       </div>
-      <div class="compound-note">MNN body state + FNN facial state = one complete greeting snapshot</div>
+      <div class="compound-note">HMN-MNN body state + FNN facial state = one complete greeting snapshot</div>
       <button class="copy-btn" onclick="copy('@MOV(Wave) @ACT(Dlt.A:2, Dlt.L:1, Tri:1) >> Axil/Rad @JNT(R.Sh:Flex=100,Abd=60)\n@FNN(Zyg.Mj:3, Orb.Oc.O:2) >> CNVII/Zyg', this)">⎘ Copy String</button>
     </div>
   </div>
@@ -335,7 +335,7 @@ footer a{color:var(--purple2);text-decoration:none;}
 <span class="t-fnn">@FNN(Orb.Or:1, Zyg.Mj:1)</span> <span class="t-nerve">>> CNVII</span>
 <span class="t-res">@RES(Ch:2, Or:1)</span> <span class="t-plc">@PLC(A)</span> <span class="t-voc">@VOC(Fl)</span> <span class="t-res">@BR(Sp2)</span></pre>
       </div>
-      <div class="compound-note">MNN body + FNN face + VRN voice = full conversational avatar state</div>
+      <div class="compound-note">HMN-MNN body + FNN face + VRN voice = full conversational avatar state</div>
       <button class="copy-btn" onclick="copy('@MOV(Idle) @ACT(TrA:1)\n@FNN(Orb.Or:1, Zyg.Mj:1) >> CNVII\n@RES(Ch:2, Or:1) @PLC(A) @VOC(Fl) @BR(Sp2)', this)">⎘ Copy String</button>
     </div>
   </div>
@@ -572,7 +572,7 @@ if (p >= 0.95) llSetVehicleType(VEHICLE_TYPE_BOAT);</pre></div>
   SECTION 4: INHABITED VEHICLES (MNN + VMN)
 ══════════════════════════════════════════ -->
 <div class="section-hdr" style="margin-top:52px">
-  <div class="tag" style="color:var(--purple2);border-color:var(--purple2);background:rgba(139,92,246,.07)">● MNN + FNN + VMN · Scene</div>
+  <div class="tag" style="color:var(--purple2);border-color:var(--purple2);background:rgba(139,92,246,.07)">● HMN-MNN + FNN + VMN · Scene</div>
   <h2>Inhabited Vehicles — Body + Vehicle + Face</h2>
   <p>The notation has no separate layer for “something riding something else” — you just compose the protocols. A physiotherapist documenting posture during driving, a simulator instructor logging pilot position under load, or a game designer scripting a cockpit scene all use the same string format.</p>
 </div>
@@ -658,11 +658,11 @@ if (p >= 0.95) llSetVehicleType(VEHICLE_TYPE_BOAT);</pre></div>
 <div class="section-hdr" style="margin-top:52px">
   <div class="tag" style="color:#94a3b8;border-color:#94a3b8;background:rgba(148,163,184,.07)">&#9679; AGENT + BEH &middot; NPCs</div>
   <h2>NPCs, Pets &amp; Companions</h2>
-  <p>In virtual worlds, NPCs are the use case. In physical rehab, the trainer watches while the patient moves — the notation captures both the intended behavior and the actual body state. The same structure applies: an identifier, an intended state (BEH or care plan), and the actual movement state (MNN/FNN).</p>
+  <p>In virtual worlds, NPCs are the use case. In physical rehab, the trainer watches while the patient moves — the notation captures both the intended behavior and the actual body state. The same structure applies: an identifier, an intended state (BEH or care plan), and the actual movement state (HMN-MNN/FNN).</p>
   <div style="margin-top:10px;padding:12px 16px;background:rgba(148,163,184,.06);border:1px solid rgba(148,163,184,.2);border-radius:8px;font-size:.8rem;line-height:1.9;color:var(--text2)">
     <strong style="color:#94a3b8">@AGENT(id, type, species, role)</strong> = who  · 
     <strong style="color:#94a3b8">@BEH(state, target, radius)</strong> = AI goal  · 
-    <strong style="color:var(--mnn)">MNN</strong> = current body state  · 
+    <strong style="color:var(--mnn)">HMN-MNN</strong> = current body state  · 
     <strong style="color:var(--fnn)">FNN</strong> = current face state
   </div>
 </div>
@@ -672,7 +672,7 @@ if (p >= 0.95) llSetVehicleType(VEHICLE_TYPE_BOAT);</pre></div>
   <div class="card">
     <div class="card-head">
       <div class="card-title">Pet Cat &mdash; Following Player</div>
-      <div class="card-desc">NPC cat trotting behind its owner. The species field in @AGENT tells the renderer to use a quadruped rig. The MNN patterns are the same.</div>
+      <div class="card-desc">NPC cat trotting behind its owner. The species field in @AGENT tells the renderer to use a quadruped rig. The HMN-MNN patterns are the same.</div>
     </div>
     <div class="card-body">
       <div class="codeblock"><span class="cbadge" style="background:rgba(148,163,184,.12);color:#94a3b8">AGENT</span>
@@ -681,7 +681,7 @@ if (p >= 0.95) llSetVehicleType(VEHICLE_TYPE_BOAT);</pre></div>
 <span class="t-mov">@MOV(Walk)</span> <span class="t-act">@ACT(Ers:1)</span> <span class="t-nerve">&gt;&gt; DorsRami</span>
 <span class="t-fnn">@FNN(Orb.Oc.O:2)</span></pre>
       </div>
-      <div class="compound-note">@AGENT = who &nbsp;&rarr;&nbsp; @BEH = AI goal &nbsp;&rarr;&nbsp; MNN+FNN = current state at this moment</div>
+      <div class="compound-note">@AGENT = who &nbsp;&rarr;&nbsp; @BEH = AI goal &nbsp;&rarr;&nbsp; HMN-MNN+FNN = current state at this moment</div>
       <button class="copy-btn" onclick="copy('@AGENT(id=Mittens,type=Pet,species=Cat)\n@BEH(Follow:Player1,Radius=1.5m)\n@MOV(Walk) @ACT(Ers:1) >> DorsRami\n@FNN(Orb.Oc.O:2)', this)">⍘ Copy String</button>
     </div>
   </div>
@@ -795,21 +795,21 @@ if (p >= 0.95) llSetVehicleType(VEHICLE_TYPE_BOAT);</pre></div>
 <button class="copy-btn" style="max-width:320px;margin-bottom:24px" onclick="copy('@ENS(Preset:MidSummerNoon)\n\n@AGENT(id=Player1,type=Avatar)\n@MOV(Walk) @ACT(Glu.Mx:2, Quad.RF:2)\n@FNN(Zyg.Mj:2)\n\n@AGENT(id=Aria,type=NPC,role=Companion) @BEH(Follow:Player1)\n@MOV(Walk) @FNN(Zyg.Mj:1, Orb.Oc.O:1)\n\n@AGENT(id=Rex,type=Pet,species=Dog) @BEH(Follow:Player1,Radius=2m)\n@MOV(Walk) @ACT(Glu.Mx:1)', this)">⍘ Copy Full Scene String</button>
 
 <div style="padding:14px 18px;background:rgba(148,163,184,.06);border:1px solid rgba(148,163,184,.2);border-radius:10px;font-size:.82rem;line-height:1.9;color:var(--text2);margin-bottom:20px">
-  <strong style="color:#94a3b8">Animal notation:</strong> Cats, dogs, horses, dragons all use the same MNN joint symbols as bipeds. The <code style="color:#94a3b8">species=</code> field in @AGENT() tells the rendering engine which rig to use — quadruped, avian, or custom. The notation string doesn't change; the renderer interprets it. This means one notation system covers all character types in one virtual world.
+  <strong style="color:#94a3b8">Animal notation:</strong> Cats, dogs, horses, dragons all use the same HMN-MNN joint symbols as bipeds. The <code style="color:#94a3b8">species=</code> field in @AGENT() tells the rendering engine which rig to use — quadruped, avian, or custom. The notation string doesn't change; the renderer interprets it. This means one notation system covers all character types in one virtual world.
 </div>
 
 
 <!-- CTA -->
 <div class="cta-bar">
   <h3>Build your own notation strings</h3>
-  <p>The AIUNITES Notation Studio lets you construct MNN, FNN, VMN, VRN and AGENT strings interactively — including NPC characters, pets, and companions.</p>
+  <p>The AIUNITES Notation Studio lets you construct HMN-MNN, FNN, VMN, VRN and AGENT strings interactively — including NPC characters, pets, and companions.</p>
   <a class="cta-btn" href="https://aiunites.com/notation-studio.html" target="_blank">◆ Open the Notation Studio</a>
 </div>
 
 </div><!-- /content -->
 
 <footer>
-  <p>AIUNITES Notation · © 2026 AIUNITES LLC · MNN v2.0 · FNN v1.0 · VMN v1.0 · VRN v1.0 · AGENT v1.0</p>
+  <p>AIUNITES Notation · © 2026 AIUNITES LLC · HMN-MNN v2.0 · FNN v1.0 · VMN v1.0 · VRN v1.0 · AGENT v1.0</p>
   <p style="margin-top:6px"><a href="https://aiunites.com">AIUNITES.com</a> · <a href="https://aiunites.com/notation-studio.html">Notation Studio</a> · <a href="https://aiunites.com/notation.html">AIUNITES Notation</a></p>
 </footer>
 

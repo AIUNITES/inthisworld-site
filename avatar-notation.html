@@ -1,9 +1,9 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Avatar Body Notation — MNN Clinical Extension | InThisWorld</title>
+  <title>Avatar Body Notation — HMN-MNN Clinical Extension | InThisWorld</title>
   <meta name="robots" content="noindex, nofollow">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -147,11 +147,11 @@
     <div class="login-card">
       <div style="font-size:2.5rem;margin-bottom:1rem;">🧬</div>
       <h1>Avatar Notation</h1>
-      <p>MNN Clinical Extension — full body notation for avatar development including pelvic and genital anatomy. Access requires a developer passphrase.</p>
+      <p>HMN-MNN Clinical Extension — full body notation for avatar development including pelvic and genital anatomy. Access requires a developer passphrase.</p>
       <input type="password" id="pass-input" placeholder="Enter passphrase" autocomplete="off">
       <button onclick="attemptLogin()">Access Reference →</button>
       <div class="login-error" id="login-error"></div>
-      <p class="login-note">This reference is part of the MNN specification (v1.4.0). Content is anatomical and clinical. Not for general audiences.</p>
+      <p class="login-note">This reference is part of the HMN-MNN specification (v1.4.0). Content is anatomical and clinical. Not for general audiences.</p>
     </div>
   </div>
 
@@ -159,16 +159,16 @@
   <div id="main-content">
 
     <div class="page-header">
-      <div class="badge">MNN Clinical Extension — v1.4.0</div>
+      <div class="badge">HMN-MNN Clinical Extension — v1.4.0</div>
       <h1>Avatar Body Notation</h1>
-      <p>Complete MNN symbol reference for avatar developers. Covers pelvic floor, sphincter, facial, and genital anatomy using the same compact/full notation as the core spec.</p>
+      <p>Complete HMN-MNN symbol reference for avatar developers. Covers pelvic floor, sphincter, facial, and genital anatomy using the same compact/full notation as the core spec.</p>
     </div>
 
     <div class="container">
       <a href="index.html" class="back-link">← Back to InThisWorld</a>
 
       <div class="notice">
-        <strong>Prior art:</strong> This content is published in the <a href="https://github.com/AIUNITES/bodspas-site/blob/main/MNN_SPEC_v1.md" target="_blank">MNN specification repository</a> (Section 14) for DMCA purposes. Web display is restricted to authenticated users. Both compact and full anatomy notation modes apply — see <a href="https://aiunites.github.io/bodspas-site/bodwave.html" target="_blank">bodwave.html</a> for the core MNN symbol set.
+        <strong>Prior art:</strong> This content is published in the <a href="https://github.com/AIUNITES/bodspas-site/blob/main/MNN_SPEC_v1.md" target="_blank">HMN-MNN specification repository</a> (Section 14) for DMCA purposes. Web display is restricted to authenticated users. Both compact and full anatomy notation modes apply — see <a href="https://aiunites.github.io/bodspas-site/bodwave.html" target="_blank">bodwave.html</a> for the core HMN-MNN symbol set.
       </div>
 
       <!-- Pelvic Floor -->
@@ -303,8 +303,8 @@
       <!-- Implementation note -->
       <section>
         <h2>Implementation Note for Avatar Rigs</h2>
-        <p>Pelvic floor and genital structures are driven by <strong>blend shapes or soft-body simulation</strong>, not skeletal rotation. They have no <code>[Pos:]</code> joint entries in the MNN spec — only <code>[Con:]</code> activation levels map to morph targets.</p>
-        <p>For Three.js (used in InThisWorld): use <code>morphTargetInfluences</code> on your avatar mesh geometry. Map each MNN symbol to a named blend shape key. Activation level <code>+</code> = ~0.3, <code>++</code> = ~0.65, <code>+++</code> = 1.0, <code>0</code> = 0.0.</p>
+        <p>Pelvic floor and genital structures are driven by <strong>blend shapes or soft-body simulation</strong>, not skeletal rotation. They have no <code>[Pos:]</code> joint entries in the HMN-MNN spec — only <code>[Con:]</code> activation levels map to morph targets.</p>
+        <p>For Three.js (used in InThisWorld): use <code>morphTargetInfluences</code> on your avatar mesh geometry. Map each HMN-MNN symbol to a named blend shape key. Activation level <code>+</code> = ~0.3, <code>++</code> = ~0.65, <code>+++</code> = 1.0, <code>0</code> = 0.0.</p>
         <pre><span class="cm">// Example Three.js morph target mapping</span>
 const MNN_MORPH_MAP = {
   'Sph.EA':    'sphincter_external_anal',
@@ -327,16 +327,16 @@ function applyMNN(mesh, symbol, level) {
       </section>
 
       <footer>
-        <p>MNN Clinical Extension v1.4.0 — © 2026 AIUNITES LLC / BODWAVE<br>
+        <p>HMN-MNN Clinical Extension v1.4.0 — © 2026 AIUNITES LLC / BODWAVE<br>
         <a href="https://github.com/AIUNITES/bodspas-site/blob/main/MNN_SPEC_v1.md" target="_blank">Full specification on GitHub</a> ·
-        <a href="https://aiunites.github.io/bodspas-site/bodwave.html" target="_blank">Core MNN at BodSpas</a> ·
+        <a href="https://aiunites.github.io/bodspas-site/bodwave.html" target="_blank">Core HMN-MNN at BodSpas</a> ·
         <a href="index.html">← InThisWorld</a></p>
       </footer>
     </div>
 
     <!-- Logout bar -->
     <div class="logout-bar">
-      <span>🔐 MNN Clinical Reference — authenticated session</span>
+      <span>🔐 HMN-MNN Clinical Reference — authenticated session</span>
       <button onclick="logout()">Log Out</button>
     </div>
 
