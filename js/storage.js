@@ -25,7 +25,7 @@ const ITWStorage = {
         users[a.username.toLowerCase()] = {
           id: 'admin_001', username: a.username.toLowerCase(),
           displayName: a.displayName, email: a.email,
-          password: a.password, isAdmin: true,
+          isAdmin: true,
           createdAt: new Date().toISOString(), gamesPlayed: 0, totalScore: 0
         };
       }
@@ -35,7 +35,7 @@ const ITWStorage = {
       users[d.username.toLowerCase()] = {
         id: 'demo_001', username: d.username.toLowerCase(),
         displayName: d.displayName, email: d.email,
-        password: d.password, isAdmin: false,
+        isAdmin: false,
         createdAt: new Date().toISOString(), gamesPlayed: 0, totalScore: 0
       };
 
@@ -79,7 +79,6 @@ const ITWStorage = {
       username,
       displayName: data.displayName,
       email: data.email || '',
-      passwordHash: data.passwordHash, // set by ITWAuth.signup after hashing
       isAdmin: data.isAdmin || isFirst,
       createdAt: new Date().toISOString(),
       gamesPlayed: 0,

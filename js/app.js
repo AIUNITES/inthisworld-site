@@ -190,108 +190,30 @@ const ITWUI = {
             <h2>🌍 InThisWorld</h2>
             <button class="itw-modal-close" onclick="ITWUI.closeAuth()">×</button>
           </div>
-          <div class="itw-tabs">
-            <button class="itw-tab active" data-tab="login" onclick="ITWUI.switchTab('login')">Log In</button>
-            <button class="itw-tab" data-tab="signup" onclick="ITWUI.switchTab('signup')">Sign Up</button>
-          </div>
-
-          <!-- Login form -->
-          <div id="itw-login-form">
-            <div class="itw-form-group">
-              <label>Username</label>
-              <input type="text" id="itw-login-user" placeholder="username" autocomplete="username">
-            </div>
-            <div class="itw-form-group">
-              <label>Password</label>
-              <input type="password" id="itw-login-pass" placeholder="password" autocomplete="current-password">
-            </div>
-            <div class="itw-error" id="itw-login-err"></div>
-            <button class="itw-btn itw-btn-primary" onclick="ITWUI.doLogin()">Log In</button>
-            <div class="itw-divider">or</div>
-            <button class="itw-btn itw-btn-secondary" onclick="ITWUI.doDemo()">👁️ Try Demo Account</button>
-            <p style="text-align:center;margin-top:0.75rem;font-size:0.75rem;color:rgba(255,255,255,0.3);">Demo: explorer / demo123</p>
-          </div>
-
-          <!-- Signup form -->
-          <div id="itw-signup-form" style="display:none;">
-            <div class="itw-form-group">
-              <label>Display Name</label>
-              <input type="text" id="itw-su-name" placeholder="Your name">
-            </div>
-            <div class="itw-form-group">
-              <label>Username</label>
-              <input type="text" id="itw-su-user" placeholder="username (letters, numbers, _)">
-            </div>
-            <div class="itw-form-group">
-              <label>Email <span style="color:rgba(255,255,255,0.3);font-size:0.8rem;">(optional)</span></label>
-              <input type="email" id="itw-su-email" placeholder="you@example.com">
-            </div>
-            <div class="itw-form-group">
-              <label>Password</label>
-              <input type="password" id="itw-su-pass" placeholder="at least 6 characters">
-            </div>
-            <div class="itw-error" id="itw-signup-err"></div>
-            <button class="itw-btn itw-btn-primary" onclick="ITWUI.doSignup()">Create Account</button>
-          </div>
+          <div id="aiu-login"></div>
+          <div class="itw-divider">or</div>
+          <button class="itw-btn itw-btn-secondary" onclick="ITWUI.doDemo()">👁️ Try Demo Account</button>
         </div>
       </div>
     `;
     document.body.insertAdjacentHTML('beforeend', html);
 
-    // Enter key support
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Enter' && document.getElementById('itw-auth-overlay').classList.contains('open')) {
-        const activeTab = document.querySelector('.itw-tab.active')?.dataset.tab;
-        if (activeTab === 'login') this.doLogin();
-        else this.doSignup();
+    AIULogin.mount(document.getElementById('aiu-login'), {
+      site: 'InThisWorld', adapter: AIULogin.mapAdapter(ITWStorage), onDone: user => {
+        this.closeAuth();
+        this.updateNav();
+        this.showToast('Welcome to InThisWorld, ' + user.displayName + '! 🌍');
       }
     });
   },
 
   openAuth() {
     document.getElementById('itw-auth-overlay').classList.add('open');
-    setTimeout(() => document.getElementById('itw-login-user')?.focus(), 50);
+    setTimeout(() => document.querySelector('#aiu-login input')?.focus(), 50);
   },
 
   closeAuth() {
     document.getElementById('itw-auth-overlay').classList.remove('open');
-  },
-
-  switchTab(tab) {
-    document.querySelectorAll('.itw-tab').forEach(t => t.classList.toggle('active', t.dataset.tab === tab));
-    document.getElementById('itw-login-form').style.display  = tab === 'login'  ? '' : 'none';
-    document.getElementById('itw-signup-form').style.display = tab === 'signup' ? '' : 'none';
-    document.getElementById('itw-login-err').textContent  = '';
-    document.getElementById('itw-signup-err').textContent = '';
-    if (tab === 'signup') this.injectGeneratedPassword();
-  },
-
-  injectGeneratedPassword() {
-    if (typeof PasswordUtils === 'undefined') return;
-    const pw = document.getElementById('itw-su-pass');
-    if (!pw || pw.value) return;
-    const v = PasswordUtils.generate();
-    pw.value = v;
-    pw.type = 'text';
-    document.getElementById('pw-suggest-bar')?.remove();
-    const bar = document.createElement('div'); bar.id = 'pw-suggest-bar';
-    bar.style.cssText = 'margin-top:8px;background:rgba(139,92,246,0.1);border:1px solid rgba(139,92,246,0.3);border-radius:8px;padding:8px 12px;font-size:0.8rem;color:#c4b5fd;display:flex;align-items:center;gap:8px;flex-wrap:wrap';
-    bar.innerHTML = '<span>🔐 Secure password generated.</span><span style="flex:1"></span><button type="button" id="pw-copy-btn" style="background:rgba(139,92,246,0.25);border:1px solid rgba(139,92,246,0.4);color:#e9d5ff;border-radius:6px;padding:3px 10px;font-size:0.78rem;cursor:pointer;font-family:inherit;">📋 Copy</button><button type="button" id="pw-regen-btn" style="background:rgba(139,92,246,0.25);border:1px solid rgba(139,92,246,0.4);color:#e9d5ff;border-radius:6px;padding:3px 10px;font-size:0.78rem;cursor:pointer;font-family:inherit;">🔄 New</button>';
-    pw.parentElement.appendChild(bar);
-    document.getElementById('pw-copy-btn').addEventListener('click', () => { navigator.clipboard.writeText(pw.value).then(() => { const b = document.getElementById('pw-copy-btn'); if(b){b.textContent='✅ Copied!';setTimeout(()=>{b.textContent='📋 Copy';},2000);} }); });
-    document.getElementById('pw-regen-btn').addEventListener('click', () => { const n = PasswordUtils.generate(); pw.value = n; });
-  },
-
-  async doLogin() {
-    const u = document.getElementById('itw-login-user').value.trim();
-    const p = document.getElementById('itw-login-pass').value;
-    const err = document.getElementById('itw-login-err');
-    try {
-      await ITWAuth.login(u, p);
-      this.closeAuth();
-      this.updateNav();
-      this.showToast('Welcome back, ' + ITWAuth.getCurrentUser().displayName + '! 🌍');
-    } catch(e) { err.textContent = e.message; }
   },
 
   async doDemo() {
@@ -301,22 +223,8 @@ const ITWUI = {
       this.updateNav();
       this.showToast('Logged in as Demo Explorer 👁️');
     } catch(e) {
-      document.getElementById('itw-login-err').textContent = e.message;
+      this.showToast(e.message);
     }
-  },
-
-  async doSignup() {
-    const name  = document.getElementById('itw-su-name').value.trim();
-    const user  = document.getElementById('itw-su-user').value.trim();
-    const email = document.getElementById('itw-su-email').value.trim();
-    const pass  = document.getElementById('itw-su-pass').value;
-    const err   = document.getElementById('itw-signup-err');
-    try {
-      await ITWAuth.signup(name, user, email, pass);
-      this.closeAuth();
-      this.updateNav();
-      this.showToast('Welcome to InThisWorld, ' + name + '! 🎉');
-    } catch(e) { err.textContent = e.message; }
   },
 
   // ── Leaderboard Modal ─────────────────────────────────────────────────────

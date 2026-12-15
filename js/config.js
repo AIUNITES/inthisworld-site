@@ -9,7 +9,6 @@ const ITW_CONFIG = {
 
   defaultDemo: {
     username: 'explorer',
-    password: 'demo123',
     displayName: 'Explorer',
     email: 'demo@inthisworld.com',
     isAdmin: false
